@@ -1,0 +1,9 @@
+# Reflection
+
+Using AI agents in this assignment significantly improved development speed, particularly during project scaffolding, repetitive TypeScript typing, and documentation preparation. Instead of manually creating every folder structure, interface, and boilerplate controller, I used AI to generate an initial foundation and then refined it into a cleaner hexagonal architecture. This approach reduced the initial setup time and allowed me to concentrate more on domain modeling and API behavior.
+
+The greatest efficiency gain came from iterative prompting. Requesting smaller components—such as a route repository contract, a compliance calculator, or a Tailwind-based table—produced more accurate and useful results than attempting to generate the entire system in a single prompt. AI also proved helpful for refactoring repeated code patterns and maintaining consistency between frontend and backend models.
+
+However, this assignment also demonstrated that AI-generated output still requires careful engineering oversight. Domain-specific aspects such as FuelEU banking and pooling logic were not reliable enough to accept without verification. I needed to review assumptions, simplify areas where requirements were unclear, and ensure that the architecture remained clean rather than becoming unnecessarily complex.
+
+If I were to extend this project further, I would introduce automated tests, stronger request validation, and more comprehensive compliance operations for banking and pooling. I would also improve the AI-assisted workflow by maintaining a clearer prompt log during development so that each generated change could be tracked more accurately.
